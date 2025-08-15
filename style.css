@@ -1,0 +1,75 @@
+.circle{
+    height: 500px;
+    width: 500px;
+    border: 5px rgb(178, 18, 226);
+    border-style: dotted;
+    border-radius: 500px;
+    position: relative;
+    margin-left: 370px;
+}
+.a1,.a2,.a3,.a4,.a5,.a6,.a6,.a7,.a8,.a9,.a10,.a11,.a12{
+    position: absolute;
+    size: 22px;
+    font-size: 50px;
+    margin: auto;
+    padding: 5px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.a12{
+    top: 50px;
+    left: 220px;
+    margin-top: -10px;
+}
+.a1{
+    top: 80px;
+    right: 100px;
+}
+.a2{
+    top: 170px;
+   right: 60px;
+}
+.a3{
+    top: 250px;
+    right: 50px;
+}
+.a4{
+    top: 340px;
+    right: 50px;
+}
+.a5{
+    top: 400px;
+    right: 110px;
+}
+.a6{
+    bottom: 10px;
+    right: 220px;
+}
+.a7{
+    bottom: 20px;
+    left: 130px;
+}
+.a8{
+    bottom: 90px;
+    left: 65px;
+}
+.a9{
+    bottom: 180px;
+    left: 40px;
+}
+.a10{
+    top: 170px;
+    left: 30px;
+}
+.a11{
+    top: 80px;
+    left: 90px;
+}
+.dot{
+    font-size: 300px;
+    text-align: center;
+}
+.dash1{
+    font-size: 40px;
+    text-align: center;
+    bottom: 400px;
+}
